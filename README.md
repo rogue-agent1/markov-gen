@@ -1,7 +1,11 @@
 # markov-gen
-Generate text using Markov chains. Zero dependencies.
+
+Generate text using Markov chains.
+
+Zero dependencies. Python 3.8+.
+
 ## Usage
-```
-python3 markov_gen.py corpus.txt -n 100
-python3 markov_gen.py book.txt --order 3
+
+```bash
+python3 markov_gen.py --help
 ```
